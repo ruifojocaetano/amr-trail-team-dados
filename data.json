@@ -2,6 +2,25 @@
  "adminHash": "9add82792362e10a29b5983b219eee29272080966f0f0d059818c8f586543543",
  "eventos": [
   {
+   "id": "emxwag637dkib",
+   "kind": "prova",
+   "nome": "Trail Natal ALRU",
+   "data": "2026-12-27",
+   "fim": "",
+   "hora": "",
+   "horas": {},
+   "modalidades": [
+    "Mini Trail 14 km"
+   ],
+   "precos": {},
+   "valor": "",
+   "local": "Azabucho, Pousos, Leiria",
+   "link": "",
+   "notas": "",
+   "autor": "Mário Caridade",
+   "vao": []
+  },
+  {
    "id": "emxvsdrys17ft",
    "nome": "𝐓𝐫𝐚𝐢𝐥 𝐑𝐮𝐧𝐧𝐢𝐧𝐠 𝐀𝐥𝐦𝐨𝐮𝐫𝐨𝐥 à 𝐕𝐢𝐬𝐭𝐚",
    "data": "2027-02-28",
@@ -66,6 +85,7 @@
   "amxw8dcplwz11n",
   "amxw8gewplvww6",
   "amxw9jtqh6jvkt",
-  "amxwad4pqabfyn"
+  "amxwad4pqabfyn",
+  "amxwag637sqitv"
  ]
 }
