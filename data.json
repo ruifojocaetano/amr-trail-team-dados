@@ -84,7 +84,12 @@
    "link": "",
    "notas": "",
    "autor": "Mário Caridade",
-   "vao": []
+   "vao": [
+    {
+     "n": "Mário Caridade",
+     "d": "Trail Longo 31 km"
+    }
+   ]
   }
  ],
  "perfis": {
@@ -118,6 +123,7 @@
   "amxwag63k035ff",
   "amxwagimhudwy1",
   "amxwait4ayvoqx",
-  "amxwamaxfr9wt9"
+  "amxwamaxfr9wt9",
+  "amxwamaxirptui"
  ]
 }
