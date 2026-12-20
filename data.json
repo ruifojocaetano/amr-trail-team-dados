@@ -2,22 +2,6 @@
  "adminHash": "9add82792362e10a29b5983b219eee29272080966f0f0d059818c8f586543543",
  "eventos": [
   {
-   "id": "emxw821m3qlwz",
-   "kind": "evento",
-   "nome": "reuniao",
-   "data": "2027-02-01",
-   "fim": "",
-   "hora": "",
-   "modalidades": [],
-   "precos": {},
-   "valor": "",
-   "local": "",
-   "link": "",
-   "notas": "",
-   "autor": "rui caetano",
-   "vao": []
-  },
-  {
    "id": "emxvsdrys17ft",
    "nome": "𝐓𝐫𝐚𝐢𝐥 𝐑𝐮𝐧𝐧𝐢𝐧𝐠 𝐀𝐥𝐦𝐨𝐮𝐫𝐨𝐥 à 𝐕𝐢𝐬𝐭𝐚",
    "data": "2027-02-28",
@@ -65,6 +49,7 @@
   "amxw7xmhoxwr3w",
   "amxw821m3tuvc6",
   "amxw821m4q2m64",
-  "amxw82flou15ah"
+  "amxw82flou15ah",
+  "amxw83xmcfsfh6"
  ]
 }
