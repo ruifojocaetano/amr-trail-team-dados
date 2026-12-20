@@ -66,6 +66,25 @@
      "d": "Mini Trail 14 km"
     }
    ]
+  },
+  {
+   "id": "emxwamaxf06dz",
+   "kind": "prova",
+   "nome": "Piódão Trail",
+   "data": "2027-04-10",
+   "fim": "",
+   "hora": "",
+   "horas": {},
+   "modalidades": [
+    "Trail Longo 31 km"
+   ],
+   "precos": {},
+   "valor": "",
+   "local": "Piódão",
+   "link": "",
+   "notas": "",
+   "autor": "Mário Caridade",
+   "vao": []
   }
  ],
  "perfis": {
@@ -98,6 +117,7 @@
   "amxwag637sqitv",
   "amxwag63k035ff",
   "amxwagimhudwy1",
-  "amxwait4ayvoqx"
+  "amxwait4ayvoqx",
+  "amxwamaxfr9wt9"
  ]
 }
