@@ -119,7 +119,12 @@
    "link": "",
    "notas": "Corrida 15K",
    "autor": "Rui Teófilo",
-   "vao": []
+   "vao": [
+    {
+     "n": "Rui Teófilo",
+     "d": ""
+    }
+   ]
   }
  ],
  "perfis": {
@@ -172,6 +177,7 @@
   "amxwbr3ylw9je0",
   "amxwbruc9lfo4r",
   "amxwbspjuy1q97",
-  "amxwbuohb6kv10"
+  "amxwbuohb6kv10",
+  "amxwbuohetisfy"
  ]
 }
