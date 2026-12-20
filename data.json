@@ -117,9 +117,14 @@
    "valor": "15",
    "local": "Peniche",
    "link": "",
-   "notas": "",
+   "notas": "Corrida 15K",
    "autor": "Rui Teófilo",
-   "vao": []
+   "vao": [
+    {
+     "n": "Rui Teófilo",
+     "d": ""
+    }
+   ]
   }
  ],
  "perfis": {
@@ -168,6 +173,8 @@
   "amxwbk35r9l6s0",
   "amxwbpr7zolba6",
   "amxwbpr839cxrc",
-  "amxwbr23i22rjx"
+  "amxwbr23i22rjx",
+  "amxwbr3ylw9je0",
+  "amxwbruc9lfo4r"
  ]
 }
