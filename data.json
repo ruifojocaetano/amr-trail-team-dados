@@ -12,13 +12,21 @@
    "autor": "Rui Caetano",
    "modalidades": [],
    "vao": [
-    "Rui Caetano"
+    {
+     "n": "RUI CAETANO",
+     "d": ""
+    },
+    {
+     "n": "Rui Caetano",
+     "d": ""
+    }
    ]
   }
  ],
  "aplicados": [
   "acorr0202",
   "amxvsdrysvo24w",
-  "amxvsdryvdmax3"
+  "amxvsdryvdmax3",
+  "amxvw4lhakixky"
  ]
 }
