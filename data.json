@@ -20,9 +20,18 @@
    "hora": "",
    "kind": "prova",
    "precos": {
-    "Mini Trail 14 km": "15"
+    "Trail Longo 31 km": "19",
+    "Trail Curto 21 km": "17",
+    "Mini Trail 14 km": "15",
+    "Caminhada 14 km": "13"
    },
    "valor": "",
+   "horas": {
+    "Trail Longo 31 km": "09:00",
+    "Trail Curto 21 km": "09:15",
+    "Mini Trail 14 km": "09:25",
+    "Caminhada 14 km": "09:30"
+   },
    "vao": [
     {
      "n": "RUI CAETANO",
@@ -50,6 +59,7 @@
   "amxw821m3tuvc6",
   "amxw821m4q2m64",
   "amxw82flou15ah",
-  "amxw83xmcfsfh6"
+  "amxw83xmcfsfh6",
+  "amxw8d52ajidjk"
  ]
 }
