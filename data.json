@@ -1,4 +1,14 @@
 {
- "eventos": [],
- "aplicados": []
+ "eventos": [
+  {
+   "id": "eteste",
+   "nome": "Prova de teste",
+   "data": "2027-01-10",
+   "autor": "Teste",
+   "vao": []
+  }
+ ],
+ "aplicados": [
+  "ateste1"
+ ]
 }
