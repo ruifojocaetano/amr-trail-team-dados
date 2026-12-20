@@ -1,0 +1,22 @@
+name: Compilar data.json
+on:
+  push:
+    paths: ['acoes/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: compilar
+  cancel-in-progress: false
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 compilar.py
+      - name: Gravar se mudou
+        run: |
+          git config user.name "github-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet || (git commit -m "Atualizar data.json" && git pull --rebase && git push)
