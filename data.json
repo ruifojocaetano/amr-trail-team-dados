@@ -18,14 +18,15 @@
     "Caminhada 14 km"
    ],
    "hora": "",
+   "kind": "prova",
+   "precos": {
+    "Mini Trail 14 km": "15"
+   },
+   "valor": "",
    "vao": [
     {
      "n": "RUI CAETANO",
      "d": "Mini Trail 14 km"
-    },
-    {
-     "n": "Rui Caetano",
-     "d": ""
     }
    ]
   }
@@ -43,6 +44,8 @@
   "amxvw96as0ixcv",
   "amxvw9fv8ddfig",
   "amxvxbgc9x423z",
-  "amxw7wnto3b9yh"
+  "amxw7wnto3b9yh",
+  "amxw7wul190pn8",
+  "amxw7xmhoxwr3w"
  ]
 }
