@@ -8,15 +8,19 @@
    "data": "2026-12-27",
    "fim": "",
    "hora": "",
-   "horas": {},
+   "horas": {
+    "Mini Trail 14 km": "09:00"
+   },
    "modalidades": [
     "Mini Trail 14 km"
    ],
-   "precos": {},
+   "precos": {
+    "Mini Trail 14 km": "0"
+   },
    "valor": "",
    "local": "Azabucho, Pousos, Leiria",
    "link": "",
-   "notas": "",
+   "notas": "Solidária, levar alimentos",
    "autor": "Mário Caridade",
    "vao": [
     {
@@ -82,7 +86,7 @@
    "valor": "",
    "local": "Piódão",
    "link": "",
-   "notas": "",
+   "notas": "Ultra 53k",
    "autor": "Mário Caridade",
    "vao": [
     {
@@ -124,6 +128,9 @@
   "amxwagimhudwy1",
   "amxwait4ayvoqx",
   "amxwamaxfr9wt9",
-  "amxwamaxirptui"
+  "amxwamaxirptui",
+  "amxwan98gn7qem",
+  "amxwaomevjpecu",
+  "amxwaovcrycfj8"
  ]
 }
