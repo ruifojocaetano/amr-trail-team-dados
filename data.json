@@ -52,6 +52,10 @@
    "autor": "Mário Caridade",
    "vao": [
     {
+     "n": "Fernanda Caridade",
+     "d": "Trail Curto 21 km"
+    },
+    {
      "n": "Mário Caridade",
      "d": "Trail Curto 21 km"
     }
@@ -89,6 +93,10 @@
     "Caminhada 14 km": "09:30"
    },
    "vao": [
+    {
+     "n": "Fernanda Caridade",
+     "d": "Mini Trail 14 km"
+    },
     {
      "n": "Mário Caridade",
      "d": "Trail Curto 21 km"
@@ -214,6 +222,8 @@
   "amxwduama4obs2",
   "amxwduamvti7hw",
   "amxwdytiz9ts3u",
-  "amxwe1k602cne4"
+  "amxwe1k602cne4",
+  "amxwe1nre56zzs",
+  "amxwe2dw32q943"
  ]
 }
