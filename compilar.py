@@ -30,6 +30,20 @@ for a in acoes:
             perfis[a['nome'][:40]] = str(a['foto'])
         else:
             perfis.pop(a['nome'][:40], None)
+    elif t == 'restaurar' and isinstance(a.get('eventos'), list):
+        if a.get('modo') == 'substituir':
+            ev.clear(); vao.clear(); perfis.clear()
+        for x in a['eventos']:
+            if not isinstance(x, dict) or not x.get('id'):
+                continue
+            c = {k: v for k, v in x.items() if k != 'vao'}
+            ev[x['id']] = c
+            vao.setdefault(x['id'], {})
+            for v in x.get('vao', []):
+                if isinstance(v, dict) and v.get('n'):
+                    vao[x['id']][str(v['n'])[:40]] = str(v.get('d', ''))[:60]
+        if isinstance(a.get('perfis'), dict):
+            perfis.update({str(k)[:40]: str(v) for k, v in a['perfis'].items()})
     elif t == 'adminPin':
         if a.get('antigo') == ahash and len(str(a.get('novo', ''))) == 64:
             ahash = str(a['novo'])
