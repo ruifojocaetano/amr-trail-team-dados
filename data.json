@@ -196,7 +196,12 @@
    "link": "",
    "notas": "MTX 16k",
    "autor": "Mário Caridade",
-   "vao": []
+   "vao": [
+    {
+     "n": "Mário Caridade",
+     "d": "Mini Trail 14 km"
+    }
+   ]
   }
  ],
  "perfis": {
@@ -266,6 +271,7 @@
   "amxwebaa03mb6g",
   "amxwebknc3vzwd",
   "amxwebuss19828",
-  "amxweil8cmzfcc"
+  "amxweil8cmzfcc",
+  "amxweil8lh80h2"
  ]
 }
