@@ -11,10 +11,17 @@
    "notas": "",
    "autor": "Rui Caetano",
    "modalidades": [
-    "Mini Trail 14 km"
+    "Trail Longo 31 km",
+    "Trail Curto 21 km",
+    "Mini Trail 14 km",
+    "Caminhada 14 km"
    ],
    "hora": "",
    "vao": [
+    {
+     "n": "RUI CAETANO",
+     "d": "Mini Trail 14 km"
+    },
     {
      "n": "Rui Caetano",
      "d": ""
@@ -28,6 +35,8 @@
   "amxvsdryvdmax3",
   "amxvw4lhakixky",
   "amxvw4z3cdtwig",
-  "amxvw8iltmkght"
+  "amxvw8iltmkght",
+  "amxvw8psany74l",
+  "amxvw92pz4yrw0"
  ]
 }
