@@ -30,6 +30,29 @@
    ]
   },
   {
+   "id": "emxwduam7jjxg",
+   "kind": "prova",
+   "nome": "Trail dos Dinossauros",
+   "data": "2027-02-14",
+   "fim": "",
+   "hora": "",
+   "horas": {
+    "Trail Curto 21 km": "09:20"
+   },
+   "modalidades": [
+    "Trail Curto 21 km"
+   ],
+   "precos": {
+    "Trail Curto 21 km": "20"
+   },
+   "valor": "",
+   "local": "Praia da areia branca, Lourinhã",
+   "link": "",
+   "notas": "",
+   "autor": "Mário Caridade",
+   "vao": []
+  },
+  {
    "id": "emxvsdrys17ft",
    "nome": "𝐓𝐫𝐚𝐢𝐥 𝐑𝐮𝐧𝐧𝐢𝐧𝐠 𝐀𝐥𝐦𝐨𝐮𝐫𝐨𝐥 à 𝐕𝐢𝐬𝐭𝐚",
    "data": "2027-02-28",
@@ -181,6 +204,7 @@
   "amxwbuohb6kv10",
   "amxwbuohetisfy",
   "amxwbvvdojkx2b",
-  "amxwd9wmrbruf6"
+  "amxwd9wmrbruf6",
+  "amxwduama4obs2"
  ]
 }
