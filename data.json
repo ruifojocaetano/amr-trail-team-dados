@@ -153,7 +153,9 @@
    "fim": "",
    "hora": "",
    "horas": {},
-   "modalidades": [],
+   "modalidades": [
+    "Mini Trail 14 km"
+   ],
    "precos": {},
    "valor": "",
    "local": "Peniche",
@@ -163,6 +165,10 @@
    "vao": [
     {
      "n": "Fernanda Caridade",
+     "d": ""
+    },
+    {
+     "n": "Mário Caridade",
      "d": ""
     },
     {
@@ -236,6 +242,8 @@
   "amxwe2dw32q943",
   "amxwe90530y33u",
   "amxwe93rb04lxc",
-  "amxwebaa03mb6g"
+  "amxwebaa03mb6g",
+  "amxwebknc3vzwd",
+  "amxwebuss19828"
  ]
 }
