@@ -176,6 +176,27 @@
      "d": ""
     }
    ]
+  },
+  {
+   "id": "emxweil8b4egw",
+   "kind": "prova",
+   "nome": "UTAX",
+   "data": "2027-10-17",
+   "fim": "",
+   "hora": "",
+   "horas": {},
+   "modalidades": [
+    "Mini Trail 14 km"
+   ],
+   "precos": {
+    "Mini Trail 14 km": "12"
+   },
+   "valor": "",
+   "local": "Castanheira de Pêra",
+   "link": "",
+   "notas": "MTX 16k",
+   "autor": "Mário Caridade",
+   "vao": []
   }
  ],
  "perfis": {
@@ -244,6 +265,7 @@
   "amxwe93rb04lxc",
   "amxwebaa03mb6g",
   "amxwebknc3vzwd",
-  "amxwebuss19828"
+  "amxwebuss19828",
+  "amxweil8cmzfcc"
  ]
 }
