@@ -1,0 +1,67 @@
+{
+ "adminHash": "9add82792362e10a29b5983b219eee29272080966f0f0d059818c8f586543543",
+ "eventos": [
+  {
+   "id": "emxvsdrys17ft",
+   "nome": "𝐓𝐫𝐚𝐢𝐥 𝐑𝐮𝐧𝐧𝐢𝐧𝐠 𝐀𝐥𝐦𝐨𝐮𝐫𝐨𝐥 à 𝐕𝐢𝐬𝐭𝐚",
+   "data": "2027-02-28",
+   "fim": "",
+   "local": "Vila Nova da Barquinha",
+   "dist": "12k",
+   "link": "https://www.instagram.com/p/Dgp6VH3sVNy/?knvt=dWxmczZpM3J6NDBr",
+   "notas": "",
+   "autor": "Rui Caetano",
+   "modalidades": [
+    "Trail Longo 31 km",
+    "Trail Curto 21 km",
+    "Mini Trail 14 km",
+    "Caminhada 14 km"
+   ],
+   "hora": "",
+   "kind": "prova",
+   "precos": {
+    "Trail Longo 31 km": "19",
+    "Trail Curto 21 km": "17",
+    "Mini Trail 14 km": "15",
+    "Caminhada 14 km": "13"
+   },
+   "valor": "",
+   "horas": {
+    "Trail Longo 31 km": "09:00",
+    "Trail Curto 21 km": "09:15",
+    "Mini Trail 14 km": "09:25",
+    "Caminhada 14 km": "09:30"
+   },
+   "vao": [
+    {
+     "n": "RUI CAETANO",
+     "d": "Mini Trail 14 km"
+    }
+   ]
+  }
+ ],
+ "perfis": {},
+ "aplicados": [
+  "acorr0202",
+  "amxvsdrysvo24w",
+  "amxvsdryvdmax3",
+  "amxvw4lhakixky",
+  "amxvw4z3cdtwig",
+  "amxvw8iltmkght",
+  "amxvw8psany74l",
+  "amxvw92pz4yrw0",
+  "amxvw96as0ixcv",
+  "amxvw9fv8ddfig",
+  "amxvxbgc9x423z",
+  "amxw7wnto3b9yh",
+  "amxw7wul190pn8",
+  "amxw7xmhoxwr3w",
+  "amxw821m3tuvc6",
+  "amxw821m4q2m64",
+  "amxw82flou15ah",
+  "amxw83xmcfsfh6",
+  "amxw8d52ajidjk",
+  "amxw8dcplwz11n",
+  "amxw8gewplvww6"
+ ]
+}
