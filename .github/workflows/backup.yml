@@ -1,0 +1,20 @@
+name: Cópia de segurança semanal
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copiar data.json para backups/
+        run: |
+          mkdir -p backups
+          cp data.json "backups/automatico_$(date -u +%F).json"
+          git config user.name "github-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add backups
+          git diff --cached --quiet || (git commit -m "Cópia de segurança semanal" && git pull --rebase && git push)
