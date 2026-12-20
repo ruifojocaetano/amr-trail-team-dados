@@ -103,6 +103,23 @@
      "d": "Trail Curto 21 km"
     }
    ]
+  },
+  {
+   "id": "emxwbuohb90i6",
+   "kind": "prova",
+   "nome": "Corrida das Fogueiras 2027",
+   "data": "2027-06-26",
+   "fim": "",
+   "hora": "",
+   "horas": {},
+   "modalidades": [],
+   "precos": {},
+   "valor": "",
+   "local": "Peniche",
+   "link": "",
+   "notas": "Corrida 15K",
+   "autor": "Rui Teófilo",
+   "vao": []
   }
  ],
  "perfis": {
@@ -154,6 +171,7 @@
   "amxwbr23i22rjx",
   "amxwbr3ylw9je0",
   "amxwbruc9lfo4r",
-  "amxwbspjuy1q97"
+  "amxwbspjuy1q97",
+  "amxwbuohb6kv10"
  ]
 }
