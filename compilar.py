@@ -11,7 +11,7 @@ for f in sorted(pathlib.Path('acoes').rglob('*.json')):
         pass
 acoes.sort(key=lambda a: (str(a.get('ts', '')), a['id']))
 
-ev, vao = {}, {}
+ev, vao, perfis = {}, {}, {}
 for a in acoes:
     t = a['tipo']
     if t == 'evento' and isinstance(a.get('evento'), dict) and a['evento'].get('id'):
@@ -24,6 +24,16 @@ for a in acoes:
         ev.pop(a.get('evento'), None)
     elif t == 'vou' and a.get('evento') in ev:
         vao[a['evento']][a.get('nome', '')[:40]] = str(a.get('dist', ''))[:60]
+    elif t == 'perfil' and a.get('nome'):
+        if a.get('foto'):
+            perfis[a['nome'][:40]] = str(a['foto'])
+        else:
+            perfis.pop(a['nome'][:40], None)
+    elif t == 'removerNome':
+        n = str(a.get('nome', ''))[:40]
+        perfis.pop(n, None)
+        for d in vao.values():
+            d.pop(n, None)
     elif t == 'naovou' and a.get('evento') in ev:
         vao[a['evento']].pop(a.get('nome', '')[:40], None)
 
@@ -33,5 +43,5 @@ for i, e in ev.items():
     eventos.append(e)
 eventos.sort(key=lambda e: (e.get('data', ''), e.get('nome', '')))
 
-out = {'eventos': eventos, 'aplicados': sorted(a['id'] for a in acoes)}
+out = {'eventos': eventos, 'perfis': dict(sorted(perfis.items())), 'aplicados': sorted(a['id'] for a in acoes)}
 pathlib.Path('data.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
