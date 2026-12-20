@@ -84,7 +84,8 @@
    "hora": "",
    "horas": {},
    "modalidades": [
-    "Trail Longo 31 km"
+    "Trail Longo 31 km",
+    "Trail Curto 21 km"
    ],
    "precos": {},
    "valor": "",
@@ -95,10 +96,6 @@
    "vao": [
     {
      "n": "Mário Caridade",
-     "d": "Trail Longo 31 km"
-    },
-    {
-     "n": "Rui Teófilo",
      "d": "Trail Longo 31 km"
     }
    ]
@@ -144,6 +141,8 @@
   "amxwarmuizwh3g",
   "amxwbgcp79b6fq",
   "amxwbiaujj3ckb",
-  "amxwbj61q9pbfg"
+  "amxwbj61q9pbfg",
+  "amxwbj9nkoe3cd",
+  "amxwbjxcaoydjv"
  ]
 }
