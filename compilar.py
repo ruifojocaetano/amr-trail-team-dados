@@ -17,19 +17,19 @@ for a in acoes:
     if t == 'evento' and isinstance(a.get('evento'), dict) and a['evento'].get('id'):
         i = a['evento']['id']
         ev[i] = dict(a['evento'], autor=a.get('autor', ''))
-        vao.setdefault(i, set())
+        vao.setdefault(i, {})
     elif t == 'editar' and a.get('evento', {}).get('id') in ev:
         ev[a['evento']['id']].update(a['evento'])
     elif t == 'apagar':
         ev.pop(a.get('evento'), None)
     elif t == 'vou' and a.get('evento') in ev:
-        vao[a['evento']].add(a.get('nome', '')[:40])
+        vao[a['evento']][a.get('nome', '')[:40]] = str(a.get('dist', ''))[:60]
     elif t == 'naovou' and a.get('evento') in ev:
-        vao[a['evento']].discard(a.get('nome', '')[:40])
+        vao[a['evento']].pop(a.get('nome', '')[:40], None)
 
 eventos = []
 for i, e in ev.items():
-    e['vao'] = sorted(n for n in vao.get(i, ()) if n)
+    e['vao'] = [{'n': n, 'd': d} for n, d in sorted(vao.get(i, {}).items()) if n]
     eventos.append(e)
 eventos.sort(key=lambda e: (e.get('data', ''), e.get('nome', '')))
 
