@@ -184,7 +184,9 @@
    "data": "2027-10-17",
    "fim": "",
    "hora": "",
-   "horas": {},
+   "horas": {
+    "Mini Trail 14 km": "10:00"
+   },
    "modalidades": [
     "Mini Trail 14 km"
    ],
@@ -194,7 +196,7 @@
    "valor": "",
    "local": "Castanheira de Pêra",
    "link": "https://stopandgo.net/events/utax-axtrail2027/registrations/INS-VBN48P4",
-   "notas": "MTX 16k",
+   "notas": "MTX 16k\n700D+",
    "autor": "Mário Caridade",
    "vao": [
     {
@@ -273,6 +275,7 @@
   "amxwebuss19828",
   "amxweil8cmzfcc",
   "amxweil8lh80h2",
-  "amxweju6ng7lj2"
+  "amxweju6ng7lj2",
+  "amxwel2pox24sm"
  ]
 }
