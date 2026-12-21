@@ -1,0 +1,281 @@
+{
+ "adminHash": "9add82792362e10a29b5983b219eee29272080966f0f0d059818c8f586543543",
+ "eventos": [
+  {
+   "id": "emxwag637dkib",
+   "kind": "prova",
+   "nome": "Trail Natal ALRU",
+   "data": "2026-12-27",
+   "fim": "",
+   "hora": "",
+   "horas": {
+    "Mini Trail 14 km": "09:00"
+   },
+   "modalidades": [
+    "Mini Trail 14 km"
+   ],
+   "precos": {
+    "Mini Trail 14 km": "0"
+   },
+   "valor": "",
+   "local": "Azabucho, Pousos, Leiria",
+   "link": "",
+   "notas": "Solidária, levar alimentos",
+   "autor": "Mário Caridade",
+   "vao": [
+    {
+     "n": "Mário Caridade",
+     "d": "Mini Trail 14 km"
+    }
+   ]
+  },
+  {
+   "id": "emxwduam7jjxg",
+   "kind": "prova",
+   "nome": "Trail dos Dinossauros",
+   "data": "2027-02-14",
+   "fim": "",
+   "hora": "",
+   "horas": {
+    "Trail Curto 21 km": "09:20"
+   },
+   "modalidades": [
+    "Trail Curto 21 km",
+    "Mini Trail 14 km"
+   ],
+   "precos": {
+    "Trail Curto 21 km": "20"
+   },
+   "valor": "",
+   "local": "Praia da areia branca, Lourinhã",
+   "link": "https://stopandgo.net/events/trilho-dos-dinossauros-2027?fbclid=IwdGRjcAWVLmFjbGNrBZUuXGV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfWYme5BzKMqngwx6JVwhgmoDosIhxqfYHoE9gRGQjwU6yrg58P36KfhK63vo_aem_ZTdrv7b9u9ypNTHyZXIZOQ",
+   "notas": "",
+   "autor": "Mário Caridade",
+   "vao": [
+    {
+     "n": "Fernanda Caridade",
+     "d": "Trail Curto 21 km"
+    },
+    {
+     "n": "Mário Caridade",
+     "d": "Trail Curto 21 km"
+    },
+    {
+     "n": "Rui Teófilo",
+     "d": "Mini Trail 14 km"
+    }
+   ]
+  },
+  {
+   "id": "emxvsdrys17ft",
+   "nome": "𝐓𝐫𝐚𝐢𝐥 𝐑𝐮𝐧𝐧𝐢𝐧𝐠 𝐀𝐥𝐦𝐨𝐮𝐫𝐨𝐥 à 𝐕𝐢𝐬𝐭𝐚",
+   "data": "2027-02-28",
+   "fim": "",
+   "local": "Vila Nova da Barquinha",
+   "dist": "12k",
+   "link": "https://www.instagram.com/p/Dgp6VH3sVNy/?knvt=dWxmczZpM3J6NDBr",
+   "notas": "",
+   "autor": "Rui Caetano",
+   "modalidades": [
+    "Trail Longo 31 km",
+    "Trail Curto 21 km",
+    "Mini Trail 14 km",
+    "Caminhada 14 km"
+   ],
+   "hora": "",
+   "kind": "prova",
+   "precos": {
+    "Trail Longo 31 km": "19",
+    "Trail Curto 21 km": "17",
+    "Mini Trail 14 km": "15",
+    "Caminhada 14 km": "13"
+   },
+   "valor": "",
+   "horas": {
+    "Trail Longo 31 km": "09:00",
+    "Trail Curto 21 km": "09:15",
+    "Mini Trail 14 km": "09:25",
+    "Caminhada 14 km": "09:30"
+   },
+   "vao": [
+    {
+     "n": "Fernanda Caridade",
+     "d": "Mini Trail 14 km"
+    },
+    {
+     "n": "Mário Caridade",
+     "d": "Trail Curto 21 km"
+    },
+    {
+     "n": "RUI CAETANO",
+     "d": "Mini Trail 14 km"
+    },
+    {
+     "n": "Rui Teófilo",
+     "d": "Mini Trail 14 km"
+    }
+   ]
+  },
+  {
+   "id": "emxwamaxf06dz",
+   "kind": "prova",
+   "nome": "Piódão Trail",
+   "data": "2027-04-10",
+   "fim": "",
+   "hora": "",
+   "horas": {},
+   "modalidades": [
+    "Trail Longo 31 km",
+    "Trail Curto 21 km"
+   ],
+   "precos": {},
+   "valor": "",
+   "local": "Piódão",
+   "link": "",
+   "notas": "Ultra 53k",
+   "autor": "Mário Caridade",
+   "vao": [
+    {
+     "n": "Mário Caridade",
+     "d": "Trail Longo 31 km"
+    },
+    {
+     "n": "Rui Teófilo",
+     "d": "Trail Curto 21 km"
+    }
+   ]
+  },
+  {
+   "id": "emxwbuohb90i6",
+   "kind": "prova",
+   "nome": "Corrida das Fogueiras 2027",
+   "data": "2027-06-26",
+   "fim": "",
+   "hora": "",
+   "horas": {},
+   "modalidades": [
+    "Mini Trail 14 km"
+   ],
+   "precos": {},
+   "valor": "",
+   "local": "Peniche",
+   "link": "https://waitastart.com/evento/corrida-das-fogueiras-2027/",
+   "notas": "Corrida 15K",
+   "autor": "Rui Teófilo",
+   "vao": [
+    {
+     "n": "Fernanda Caridade",
+     "d": ""
+    },
+    {
+     "n": "Mário Caridade",
+     "d": ""
+    },
+    {
+     "n": "Rui Teófilo",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "emxweil8b4egw",
+   "kind": "prova",
+   "nome": "UTAX",
+   "data": "2027-10-17",
+   "fim": "",
+   "hora": "",
+   "horas": {
+    "Mini Trail 14 km": "10:00"
+   },
+   "modalidades": [
+    "Mini Trail 14 km"
+   ],
+   "precos": {
+    "Mini Trail 14 km": "12"
+   },
+   "valor": "",
+   "local": "Castanheira de Pêra",
+   "link": "https://stopandgo.net/events/utax-axtrail2027/registrations/INS-VBN48P4",
+   "notas": "MTX 16k\n700D+",
+   "autor": "Mário Caridade",
+   "vao": [
+    {
+     "n": "Mário Caridade",
+     "d": "Mini Trail 14 km"
+    }
+   ]
+  }
+ ],
+ "perfis": {
+  "Fernanda Caridade": "fotos/fernanda-caridade_mxwe1j0w.jpg",
+  "João Carlos": "fotos/joao-carlos_mxwd9v8w.jpg",
+  "Mário Caridade": "fotos/mario-caridade_mxwad3fu.jpg",
+  "Rui Teófilo": "fotos/rui-teofilo_mxwbgbe4.jpg"
+ },
+ "aplicados": [
+  "acorr0202",
+  "amxvsdrysvo24w",
+  "amxvsdryvdmax3",
+  "amxvw4lhakixky",
+  "amxvw4z3cdtwig",
+  "amxvw8iltmkght",
+  "amxvw8psany74l",
+  "amxvw92pz4yrw0",
+  "amxvw96as0ixcv",
+  "amxvw9fv8ddfig",
+  "amxvxbgc9x423z",
+  "amxw7wnto3b9yh",
+  "amxw7wul190pn8",
+  "amxw7xmhoxwr3w",
+  "amxw821m3tuvc6",
+  "amxw821m4q2m64",
+  "amxw82flou15ah",
+  "amxw83xmcfsfh6",
+  "amxw8d52ajidjk",
+  "amxw8dcplwz11n",
+  "amxw8gewplvww6",
+  "amxw9jtqh6jvkt",
+  "amxwad4pqabfyn",
+  "amxwag637sqitv",
+  "amxwag63k035ff",
+  "amxwagimhudwy1",
+  "amxwait4ayvoqx",
+  "amxwamaxfr9wt9",
+  "amxwamaxirptui",
+  "amxwan98gn7qem",
+  "amxwaomevjpecu",
+  "amxwaovcrycfj8",
+  "amxwarmuizwh3g",
+  "amxwbgcp79b6fq",
+  "amxwbiaujj3ckb",
+  "amxwbj61q9pbfg",
+  "amxwbj9nkoe3cd",
+  "amxwbjxcaoydjv",
+  "amxwbk35r9l6s0",
+  "amxwbpr7zolba6",
+  "amxwbpr839cxrc",
+  "amxwbr23i22rjx",
+  "amxwbr3ylw9je0",
+  "amxwbruc9lfo4r",
+  "amxwbspjuy1q97",
+  "amxwbuohb6kv10",
+  "amxwbuohetisfy",
+  "amxwbvvdojkx2b",
+  "amxwd9wmrbruf6",
+  "amxwduama4obs2",
+  "amxwduamvti7hw",
+  "amxwdytiz9ts3u",
+  "amxwe1k602cne4",
+  "amxwe1nre56zzs",
+  "amxwe2dw32q943",
+  "amxwe90530y33u",
+  "amxwe93rb04lxc",
+  "amxwebaa03mb6g",
+  "amxwebknc3vzwd",
+  "amxwebuss19828",
+  "amxweil8cmzfcc",
+  "amxweil8lh80h2",
+  "amxweju6ng7lj2",
+  "amxwel2pox24sm"
+ ]
+}
