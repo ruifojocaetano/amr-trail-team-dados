@@ -48,7 +48,12 @@
    "link": "",
    "notas": "Treino",
    "autor": "Mário Caridade",
-   "vao": []
+   "vao": [
+    {
+     "n": "Mário Caridade",
+     "d": ""
+    }
+   ]
   },
   {
    "id": "emxwduam7jjxg",
@@ -339,6 +344,7 @@
   "amy5lmknnyszij",
   "amy5lmu9ga9ri7",
   "amy67rq52f0m7t",
-  "amy7oq6xpp7p0m"
+  "amy7oq6xpp7p0m",
+  "amy7oq6yajknk9"
  ]
 }
