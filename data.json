@@ -46,9 +46,13 @@
    "valor": "0",
    "local": "Estrada Romana, Alqueidão da Serra",
    "link": "",
-   "notas": "Treino",
+   "notas": "Treino 15K",
    "autor": "Mário Caridade",
    "vao": [
+    {
+     "n": "Luis Monteiro",
+     "d": ""
+    },
     {
      "n": "Mário Caridade",
      "d": ""
@@ -345,6 +349,9 @@
   "amy5lmu9ga9ri7",
   "amy67rq52f0m7t",
   "amy7oq6xpp7p0m",
-  "amy7oq6yajknk9"
+  "amy7oq6yajknk9",
+  "amy7oqljgnq0jz",
+  "amy7oqzigbh23t",
+  "amy7rg00npz0si"
  ]
 }
