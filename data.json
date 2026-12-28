@@ -34,6 +34,23 @@
    ]
   },
   {
+   "id": "emy7oq6xnt7r8",
+   "kind": "evento",
+   "nome": "Fórnea à Vista",
+   "data": "2027-01-03",
+   "fim": "",
+   "hora": "09:15",
+   "horas": {},
+   "modalidades": [],
+   "precos": {},
+   "valor": "0",
+   "local": "Estrada Romana, Alqueidão da Serra",
+   "link": "",
+   "notas": "Treino",
+   "autor": "Mário Caridade",
+   "vao": []
+  },
+  {
    "id": "emxwduam7jjxg",
    "kind": "prova",
    "nome": "Trail dos Dinossauros",
@@ -321,6 +338,7 @@
   "amy5lm7t4bb4vl",
   "amy5lmknnyszij",
   "amy5lmu9ga9ri7",
-  "amy67rq52f0m7t"
+  "amy67rq52f0m7t",
+  "amy7oq6xpp7p0m"
  ]
 }
