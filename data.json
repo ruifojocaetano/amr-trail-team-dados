@@ -316,6 +316,23 @@
    "vao": []
   },
   {
+   "id": "emybi5t4nftnw",
+   "kind": "prova",
+   "nome": "Douro  Montemuro  Ultra  Trilhos",
+   "data": "2027-06-06",
+   "fim": "",
+   "hora": "",
+   "horas": {},
+   "modalidades": [],
+   "precos": {},
+   "valor": "",
+   "local": "Cinfães https://stopandgo.net/events/douro-montemuro-ultra-trilhos-2027",
+   "link": "https://stopandgo.net/events/douro-montemuro-ultra-trilhos-2027",
+   "notas": "Sugestão",
+   "autor": "Mário Caridade",
+   "vao": []
+  },
+  {
    "id": "emxwbuohb90i6",
    "kind": "prova",
    "nome": "Corrida das Fogueiras 2027",
@@ -496,6 +513,7 @@
   "amybhdub4oyc9n",
   "amybhdymqok608",
   "amybhktzvanfjw",
-  "amybho8b2k20zc"
+  "amybho8b2k20zc",
+  "amybi5t4o54oi9"
  ]
 }
