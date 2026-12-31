@@ -226,6 +226,23 @@
    ]
   },
   {
+   "id": "emybgea7amfai",
+   "kind": "prova",
+   "nome": "Trilhos da Nexebra Trail",
+   "data": "2027-05-09",
+   "fim": "",
+   "hora": "",
+   "horas": {},
+   "modalidades": [],
+   "precos": {},
+   "valor": "",
+   "local": "Chão de Couce, Ansião",
+   "link": "https://stopandgo.net/events/trilhos-da-nexebra-trail-2027",
+   "notas": "Segunda fase até 16 de janeiro ⚠️",
+   "autor": "Mário Caridade",
+   "vao": []
+  },
+  {
    "id": "emxwbuohb90i6",
    "kind": "prova",
    "nome": "Corrida das Fogueiras 2027",
@@ -391,6 +408,7 @@
   "amybfvscbj8z1c",
   "amybfy5hl61iq1",
   "amybg1mlalwgq7",
-  "amybg1x8ctfqlw"
+  "amybg1x8ctfqlw",
+  "amybgea7a495qy"
  ]
 }
