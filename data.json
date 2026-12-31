@@ -193,6 +193,23 @@
    "vao": []
   },
   {
+   "id": "emybgxxevfqa7",
+   "kind": "prova",
+   "nome": "Alcanena Trail",
+   "data": "2027-03-21",
+   "fim": "",
+   "hora": "",
+   "horas": {},
+   "modalidades": [],
+   "precos": {},
+   "valor": "",
+   "local": "Minde",
+   "link": "",
+   "notas": "",
+   "autor": "Fernanda Caridade",
+   "vao": []
+  },
+  {
    "id": "emybfvscbt1cc",
    "kind": "prova",
    "nome": "4.ª edição do Trail Cabeços de São Miguel",
@@ -446,6 +463,7 @@
   "amybgea7a495qy",
   "amybgqcynlzc0c",
   "amybgv7iptrc6l",
-  "amybgwqzidc9uk"
+  "amybgwqzidc9uk",
+  "amybgxxev5dw5w"
  ]
 }
