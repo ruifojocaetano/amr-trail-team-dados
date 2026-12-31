@@ -207,7 +207,12 @@
    "link": "",
    "notas": "",
    "autor": "Fernanda Caridade",
-   "vao": []
+   "vao": [
+    {
+     "n": "Fernanda Caridade",
+     "d": ""
+    }
+   ]
   },
   {
    "id": "emybfvscbt1cc",
@@ -464,6 +469,7 @@
   "amybgqcynlzc0c",
   "amybgv7iptrc6l",
   "amybgwqzidc9uk",
-  "amybgxxev5dw5w"
+  "amybgxxev5dw5w",
+  "amybgxxf7f4brh"
  ]
 }
