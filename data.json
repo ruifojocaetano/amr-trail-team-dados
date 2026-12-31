@@ -176,6 +176,23 @@
    "vao": []
   },
   {
+   "id": "emybfvscbt1cc",
+   "kind": "prova",
+   "nome": "4.ª edição do Trail Cabeços de São Miguel",
+   "data": "2027-04-04",
+   "fim": "",
+   "hora": "",
+   "horas": {},
+   "modalidades": [],
+   "precos": {},
+   "valor": "",
+   "local": "São Miguel do Rio Torto, concelho de Abrantes",
+   "link": "https://www.trilhoperdido.com/evento/4-Trail-Cabecos-de-Sao-Miguel",
+   "notas": "",
+   "autor": "Mário Caridade",
+   "vao": []
+  },
+  {
    "id": "emxwamaxf06dz",
    "kind": "prova",
    "nome": "Piódão Trail",
@@ -370,6 +387,7 @@
   "amy7oqljgnq0jz",
   "amy7oqzigbh23t",
   "amy7rg00npz0si",
-  "amybfsmsy1xotb"
+  "amybfsmsy1xotb",
+  "amybfvscbj8z1c"
  ]
 }
