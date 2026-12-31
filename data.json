@@ -60,6 +60,23 @@
    ]
   },
   {
+   "id": "emybh9ux3645w",
+   "kind": "prova",
+   "nome": "11ª edição do Trail Serra D’Aire",
+   "data": "2027-01-24",
+   "fim": "",
+   "hora": "",
+   "horas": {},
+   "modalidades": [],
+   "precos": {},
+   "valor": "",
+   "local": "Bairro, Ourém",
+   "link": "https://stopandgo.net/events/trail-serra-daire-2027",
+   "notas": "Inscrições até 17 de janeiro",
+   "autor": "Mário Caridade",
+   "vao": []
+  },
+  {
    "id": "emxwduam7jjxg",
    "kind": "prova",
    "nome": "Trail dos Dinossauros",
@@ -470,6 +487,7 @@
   "amybgv7iptrc6l",
   "amybgwqzidc9uk",
   "amybgxxev5dw5w",
-  "amybgxxf7f4brh"
+  "amybgxxf7f4brh",
+  "amybh9ux4g9joq"
  ]
 }
