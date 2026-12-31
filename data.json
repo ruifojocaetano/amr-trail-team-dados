@@ -383,7 +383,12 @@
    "link": "",
    "notas": "Sugestão",
    "autor": "Mário Caridade",
-   "vao": []
+   "vao": [
+    {
+     "n": "Mário Caridade",
+     "d": ""
+    }
+   ]
   },
   {
    "id": "emxweil8b4egw",
@@ -532,6 +537,7 @@
   "amybhktzvanfjw",
   "amybho8b2k20zc",
   "amybi5t4o54oi9",
-  "amybicoooywhvk"
+  "amybicoooywhvk",
+  "amybicooyo93s9"
  ]
 }
