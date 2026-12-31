@@ -159,6 +159,23 @@
    ]
   },
   {
+   "id": "emybfsmsywd38",
+   "kind": "prova",
+   "nome": "Mação Trail",
+   "data": "2027-03-07",
+   "fim": "",
+   "hora": "",
+   "horas": {},
+   "modalidades": [],
+   "precos": {},
+   "valor": "",
+   "local": "Mação",
+   "link": "https://www.trilhoperdido.com/evento/Macao-Trail-2027",
+   "notas": "",
+   "autor": "Mário Caridade",
+   "vao": []
+  },
+  {
    "id": "emxwamaxf06dz",
    "kind": "prova",
    "nome": "Piódão Trail",
@@ -352,6 +369,7 @@
   "amy7oq6yajknk9",
   "amy7oqljgnq0jz",
   "amy7oqzigbh23t",
-  "amy7rg00npz0si"
+  "amy7rg00npz0si",
+  "amybfsmsy1xotb"
  ]
 }
