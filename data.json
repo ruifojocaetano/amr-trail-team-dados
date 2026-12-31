@@ -193,23 +193,6 @@
    "vao": []
   },
   {
-   "id": "emybgwqzifgqj",
-   "kind": "prova",
-   "nome": "Alcanena Trail",
-   "data": "2027-03-21",
-   "fim": "",
-   "hora": "",
-   "horas": {},
-   "modalidades": [],
-   "precos": {},
-   "valor": "",
-   "local": "Minde, Alcanena",
-   "link": "",
-   "notas": "",
-   "autor": "Mário Caridade",
-   "vao": []
-  },
-  {
    "id": "emybgxxevfqa7",
    "kind": "prova",
    "nome": "Alcanena Trail",
@@ -312,6 +295,23 @@
    "local": "Chão de Couce, Ansião",
    "link": "https://stopandgo.net/events/trilhos-da-nexebra-trail-2027",
    "notas": "Segunda fase até 16 de janeiro ⚠️",
+   "autor": "Mário Caridade",
+   "vao": []
+  },
+  {
+   "id": "emybhktzuvz4u",
+   "kind": "prova",
+   "nome": "Trail do Vale",
+   "data": "2027-05-16",
+   "fim": "",
+   "hora": "",
+   "horas": {},
+   "modalidades": [],
+   "precos": {},
+   "valor": "",
+   "local": "Tomar",
+   "link": "https://lap2go.com/pt/event/trail-do-vale-2027",
+   "notas": "",
    "autor": "Mário Caridade",
    "vao": []
   },
@@ -493,6 +493,8 @@
   "amybhb18spsp78",
   "amybhc2vd93vbn",
   "amybhcmjgyj4bw",
-  "amybhdub4oyc9n"
+  "amybhdub4oyc9n",
+  "amybhdymqok608",
+  "amybhktzvanfjw"
  ]
 }
